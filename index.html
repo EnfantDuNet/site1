@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Vintage Clothing</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;background:#0a0806}
+#canvas-container{position:fixed;inset:0}
+canvas{display:block;touch-action:none}
+#hud{position:fixed;bottom:32px;left:50%;transform:translateX(-50%);z-index:50;opacity:0;transition:opacity .6s;pointer-events:none}
+#hud.on{opacity:1;pointer-events:auto}
+#enter-btn{background:transparent;border:1px solid #c9a96e;color:#c9a96e;font-family:Georgia,serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;padding:12px 36px;cursor:pointer;transition:background .3s,color .3s}
+#enter-btn:hover{background:#c9a96e;color:#0a0806}
+#ov{position:fixed;inset:0;z-index:200;background:#0a0806;opacity:0;pointer-events:none;transition:opacity 1.2s}
+#ov.in{opacity:1}
+#wf{position:fixed;inset:0;z-index:300;opacity:0;pointer-events:none;transition:opacity 0.5s ease}
+#wf.on{opacity:1;pointer-events:auto}
+#wf iframe{width:100%;height:100%;border:none}
+#debug{display:none}
+#vig{position:fixed;inset:0;z-index:10;pointer-events:none;background:radial-gradient(ellipse at center,transparent 50%,rgba(5,3,1,.72) 100%)}
+</style></head><body>
+<div id="vig"></div>
+<div id="hud" style="display:none"><button id="enter-btn">Entrer dans la boutique</button></div>
+<div id="ov"></div>
+<div id="wf"><iframe id="iframe" src="about:blank"></iframe></div>
+<div id="debug"></div>
+<div id="canvas-container"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+(function(){
+
+var renderer=new THREE.WebGLRenderer({antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true;
+renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.outputEncoding=THREE.sRGBEncoding;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure=0.85;
+document.getElementById('canvas-container').appendChild(renderer.domElement);
+
+// ── Curseur vintage personnalise : etoile a 8 branches (motif Hanout), pas de rond generique ──
+var CURSOR_DEFAULT='url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%2212%2C3%2013.53%2C8.3%2018.36%2C5.64%2015.7%2C10.47%2021%2C12%2015.7%2C13.53%2018.36%2C18.36%2013.53%2C15.7%2012%2C21%2010.47%2C15.7%205.64%2C18.36%208.3%2C13.53%203%2C12%208.3%2C10.47%205.64%2C5.64%2010.47%2C8.3%22%20fill%3D%22none%22%20stroke%3D%22%23c9a96e%22%20stroke-width%3D%221.1%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%221%22%20fill%3D%22%23c9a96e%22%2F%3E%3C%2Fsvg%3E") 12 12, auto';
+var CURSOR_HOVER='url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2228%22%20height%3D%2228%22%20viewBox%3D%220%200%2028%2028%22%3E%3Cpolygon%20points%3D%2214%2C3%2015.84%2C9.57%2021.78%2C6.22%2018.43%2C12.16%2025%2C14%2018.43%2C15.84%2021.78%2C21.78%2015.84%2C18.43%2014%2C25%2012.16%2C18.43%206.22%2C21.78%209.57%2C15.84%203%2C14%209.57%2C12.16%206.22%2C6.22%2012.16%2C9.57%22%20fill%3D%22rgba%28201%2C169%2C110%2C0.22%29%22%20stroke%3D%22%23c9a96e%22%20stroke-width%3D%221.3%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2214%22%20r%3D%221.3%22%20fill%3D%22%23c9a96e%22%2F%3E%3C%2Fsvg%3E") 14 14, pointer';
+var CURSOR_GRABBING='url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpolygon%20points%3D%2212%2C4.5%2013.26%2C8.95%2017.3%2C6.7%2015.05%2C10.74%2019.5%2C12%2015.05%2C13.26%2017.3%2C17.3%2013.26%2C15.05%2012%2C19.5%2010.74%2C15.05%206.7%2C17.3%208.95%2C13.26%204.5%2C12%208.95%2C10.74%206.7%2C6.7%2010.74%2C8.95%22%20fill%3D%22%23c9a96e%22%20stroke%3D%22%23c9a96e%22%20stroke-width%3D%221%22%2F%3E%3C%2Fsvg%3E") 12 12, grabbing';
+renderer.domElement.style.cursor=CURSOR_DEFAULT;
+
+var scene=new THREE.Scene();
+scene.background=new THREE.Color(0x180a02);
+scene.fog=new THREE.FogExp2(0x2a1005,0.007);
+
+// ── Environment map procedurale : indispensable pour que les materiaux
+// metalliques (metalness eleve) reflechissent quelque chose au lieu d'etre noirs ──
+// Degrade vertical chaud (haut clair / bas sombre) applique via une texture canvas
+(function(){
+  var c=document.createElement('canvas');
+  c.width=2;c.height=256;
+  var g=c.getContext('2d');
+  var grd=g.createLinearGradient(0,0,0,256);
+  grd.addColorStop(0,'#fff2d0');
+  grd.addColorStop(0.4,'#c9874a');
+  grd.addColorStop(0.75,'#3a1a08');
+  grd.addColorStop(1,'#0a0502');
+  g.fillStyle=grd;
+  g.fillRect(0,0,2,256);
+  var envTex=new THREE.CanvasTexture(c);
+  envTex.mapping=THREE.EquirectangularReflectionMapping;
+  envTex.encoding=THREE.sRGBEncoding;
+  scene.environment=envTex;
+})();
+
+var camera=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,0.1,600);
+camera.position.set(0,45,8);
+
+// Sky sphere
+var skySphere=new THREE.Mesh(
+  new THREE.SphereGeometry(350,24,12),
+  new THREE.MeshBasicMaterial({color:0x180a02,side:THREE.BackSide})
+);
+scene.add(skySphere);
+
+// Horizon warm glow
+var hPlane=new THREE.Mesh(
+  new THREE.PlaneGeometry(800,80),
+  new THREE.MeshBasicMaterial({color:0x7a2e08,transparent:true,opacity:0.3,depthWrite:false})
+);
+hPlane.position.set(0,6,-200);
+scene.add(hPlane);
+
+var sunDisk=new THREE.Mesh(
+  new THREE.CircleGeometry(55,32),
+  new THREE.MeshBasicMaterial({color:0xd44a08,transparent:true,opacity:0.15,depthWrite:false})
+);
+sunDisk.position.set(35,14,-180);
+scene.add(sunDisk);
+
+// Floor
+var floorMesh=null;
+(function(){
+  var sz=512,cv=document.createElement('canvas');
+  cv.width=cv.height=sz;
+  var ctx=cv.getContext('2d');
+  ctx.fillStyle='#b89560';
+  ctx.fillRect(0,0,sz,sz);
+  var tw=64,th=40;
+  for(var row=0;row<Math.ceil(sz/th)+1;row++){
+    var off=(row%2)*(tw/2);
+    for(var col=-1;col<Math.ceil(sz/tw)+1;col++){
+      var x=col*tw+off, y=row*th, r=Math.random();
+      ctx.fillStyle='hsl(33,'+(20+r*12)+'%,'+(44+r*12)+'%)';
+      ctx.fillRect(x+2,y+2,tw-4,th-4);
+      ctx.strokeStyle='#6a4e28';
+      ctx.lineWidth=1.5;
+      ctx.strokeRect(x+1.5,y+1.5,tw-3,th-3);
+    }
+  }
+  var tex=new THREE.CanvasTexture(cv);
+  tex.wrapS=tex.wrapT=THREE.RepeatWrapping;
+  tex.repeat.set(12,12);
+  var fl=new THREE.Mesh(
+    new THREE.PlaneGeometry(400,400),
+    new THREE.MeshStandardMaterial({map:tex,roughness:0.9,metalness:0.02})
+  );
+  fl.rotation.x=-Math.PI/2;
+  fl.position.y=-0.5;
+  fl.receiveShadow=true;
+  fl.visible=false; // cache pendant la vue logo, reapparait au clic
+  scene.add(fl);
+  floorMesh=fl;
+})();
+
+// Lights
+scene.add(new THREE.AmbientLight(0x3d1e08,0.7));
+
+var sun=new THREE.DirectionalLight(0xd4723a,1.1);
+sun.position.set(50,70,40);
+sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048);
+sun.shadow.camera.left=sun.shadow.camera.bottom=-100;
+sun.shadow.camera.right=sun.shadow.camera.top=100;
+sun.shadow.camera.far=300;
+sun.shadow.bias=-0.001;
+scene.add(sun);
+
+var backL=new THREE.DirectionalLight(0xff8030,0.3);
+backL.position.set(-40,30,-60);
+scene.add(backL);
+
+var interior=new THREE.PointLight(0xf5c060,2.8,90,2);
+interior.position.set(0,14,-20);
+interior.castShadow=true;
+scene.add(interior);
+
+var spot=new THREE.SpotLight(0xffd080,1.6,70,Math.PI/5,0.5,1.5);
+spot.position.set(10,22,2);
+spot.target.position.set(0,0,-15);
+scene.add(spot);
+scene.add(spot.target);
+
+var screenGlow=new THREE.PointLight(0x7ab8ff,0.9,22,2);
+screenGlow.position.set(12,7,-53.5);
+scene.add(screenGlow);
+
+scene.add(new THREE.HemisphereLight(0x7a3a10,0x1a0802,0.45));
+
+// Dust
+var DN=500,dGeo=new THREE.BufferGeometry(),dPos=new Float32Array(DN*3);
+for(var i=0;i<DN;i++){dPos[i*3]=(Math.random()-.5)*80;dPos[i*3+1]=Math.random()*22;dPos[i*3+2]=(Math.random()-.5)*100-10;}
+dGeo.setAttribute('position',new THREE.BufferAttribute(dPos,3));
+var dust=new THREE.Points(dGeo,new THREE.PointsMaterial({color:0xd4a85a,size:0.07,transparent:true,opacity:0.4,sizeAttenuation:true}));
+scene.add(dust);
+
+// Load models
+var loader=new THREE.GLTFLoader();
+var loadedCount=0;
+
+function onModelLoaded(){
+  loadedCount++;
+}
+
+var hanoutScene=null;
+var pcScene=null;
+loader.load('hanout.gltf',function(g){
+  g.scene.traverse(function(o){if(o.isMesh){o.castShadow=true;o.receiveShadow=true;}});
+  hanoutScene=g.scene;
+  hanoutScene.visible=false; // cache pendant la vue logo, reapparait au clic
+  scene.add(hanoutScene);
+  onModelLoaded();
+},null,
+function(e){console.error('hanout err',e);onModelLoaded();});
+
+
+// ── Logo flottant : remplace le bouton "Entrer dans la boutique" ──
+var logoMesh=null, logoGroup=null;
+var logoHover=false, logoScale=1, logoTargetScale=1;
+var LOGO_Y=45; // hauteur du logo flottant (bien au-dessus du hanout)
+var LOGO_BASE_SCALE=1; // recalcule apres chargement selon la taille reelle du modele
+
+// ── Rotation manuelle du logo (drag souris/tactile) ──
+var LOGO_BASE_ROT_SPEED=0.6; // vitesse de rotation ambiante (rad/s), identique a l'ancienne animation
+var logoDragging=false, logoDragMoved=false;
+var logoPointerLastX=0, logoPointerLastY=0;
+var logoRotVelY=LOGO_BASE_ROT_SPEED; // vitesse angulaire courante (inertie)
+var logoTiltX=0; // inclinaison verticale courante (drag vertical)
+
+// ── Logo : on ignore la géométrie du GLTF et on crée un disque Three.js
+// sur lequel on applique la texture extraite du GLTF. Ca garantit un logo
+// parfaitement rond quelle que soit la forme du mesh d'origine.
+loader.load('logo.gltf',function(g){
+
+  // Extraire la texture depuis le premier mesh du GLTF
+  var logoTex=null;
+  g.scene.traverse(function(o){
+    if(o.isMesh && o.material && o.material.map && !logoTex){
+      logoTex=o.material.map;
+      logoTex.format=THREE.RGBAFormat;
+      logoTex.needsUpdate=true;
+    }
+  });
+
+  var RADIUS  = 2;     // rayon (unites de scene)
+  var HALF_T  = 0.22;  // demi-epaisseur — medaille bien epaisse
+
+  // ── Matériaux ──
+  var goldMat = new THREE.MeshStandardMaterial({
+    color: 0xc9a96e, metalness: 0.95, roughness: 0.12, envMapIntensity: 2.2
+  });
+
+  // Face AVANT : texture logo avec UV propres (CircleGeometry UV = polaires standard)
+  // La texture Three.js mappe (0,0)=centre → (1,1)=bord.
+  // On flip U pour corriger le miroir natif du CircleGeo vu de -Z.
+  if(logoTex){
+    logoTex.repeat.set(-1, 1);
+    logoTex.offset.set(1, 0);
+    logoTex.needsUpdate = true;
+  }
+  var frontMat = new THREE.MeshStandardMaterial({
+    map: logoTex, color: 0xffffff,
+    metalness: 0.4, roughness: 0.35, envMapIntensity: 1.1,
+    side: THREE.FrontSide
+  });
+
+  // Face ARRIERE : même texture mais miroir vertical (le dos d'une médaille
+  // montre le logo en transparence, inversé — effet réaliste)
+  var backTex = null;
+  if(logoTex){
+    backTex = logoTex.clone();
+    backTex.repeat.set(1, -1);  // flip V pour remettre à l'endroit vu de derrière
+    backTex.offset.set(0, 1);
+    backTex.needsUpdate = true;
+  }
+  var backMat = new THREE.MeshStandardMaterial({
+    map: backTex, color: 0xffffff,
+    metalness: 0.55, roughness: 0.3, envMapIntensity: 1.4,
+    side: THREE.FrontSide
+  });
+
+  // ── Face avant : CircleGeometry regarde +Z ──
+  var faceGeo = new THREE.CircleGeometry(RADIUS, 128);
+  var faceFront = new THREE.Mesh(faceGeo, frontMat);
+  faceFront.rotation.z = Math.PI;   // retourner le texte à l'endroit
+  faceFront.position.z =  HALF_T;   // face avant
+
+  // ── Face arrière : CircleGeometry retourné (regarde -Z) ──
+  var faceBack = new THREE.Mesh(faceGeo, backMat);
+  faceBack.rotation.y  = Math.PI;    // retourner pour que la normale pointe -Z
+  faceBack.rotation.z  = 0;          // sans rotation Z = texte à l'endroit vu de derrière
+  faceBack.position.z  = -HALF_T;   // face arrière
+
+  // ── Flanc : cylindre OUVERT (juste le tube), exactement flush avec les deux faces ──
+  var sideGeo = new THREE.CylinderGeometry(RADIUS, RADIUS, HALF_T*2, 128, 1, true);
+  var side = new THREE.Mesh(sideGeo, goldMat);
+  side.rotation.x = Math.PI / 2;
+
+  logoGroup = new THREE.Group();
+  logoGroup.add(side);
+  logoGroup.add(faceBack);
+  logoGroup.add(faceFront);
+  logoMesh = faceFront; // pour le raycast
+
+  LOGO_BASE_SCALE = 1;
+  logoGroup.position.set(0,LOGO_Y,0);
+  scene.add(logoGroup);
+
+  // Lumiere ponctuelle dediee pour faire briller le metal
+  var logoLight=new THREE.PointLight(0xfff2d0,1.6,30,2);
+  logoLight.position.set(2,LOGO_Y+3,5);
+  scene.add(logoLight);
+  onModelLoaded();
+},null,
+function(e){
+  console.error('logo err',e);
+  document.getElementById('debug').style.cssText='display:block;position:fixed;top:60px;left:10px;z-index:999;color:#f55;background:#000;font-family:monospace;font-size:12px;padding:8px;max-width:90vw;white-space:pre-wrap';
+  document.getElementById('debug').textContent='ERREUR chargement logo.gltf: '+(e&&e.message?e.message:JSON.stringify(e));
+  onModelLoaded();
+});
+
+// Texture de l'ecran du PC : image statique affichee tant qu'on n'est pas entre dans le site
+var screenTex=new THREE.TextureLoader().load('screen.jpg');
+screenTex.encoding=THREE.sRGBEncoding;
+var screenMat=new THREE.MeshBasicMaterial({map:screenTex,toneMapped:false});
+
+loader.load('pc.gltf',function(g){
+  // On NE touche PAS a la position du modele : il garde sa position d'origine dans la scene.
+  var box=new THREE.Box3().setFromObject(g.scene);
+  var center=box.getCenter(new THREE.Vector3());
+  var dbg=document.getElementById('debug');
+  var lines=['=== Meshes dans pc.gltf ==='];
+
+  var candidateMeshes=[];
+  g.scene.traverse(function(o){
+    if(o.isMesh&&o.material){
+      o.material=o.material.clone();
+      var b=new THREE.Box3().setFromObject(o);
+      var sz=new THREE.Vector3();b.getSize(sz);
+      var c=o.material.color?('#'+o.material.color.getHexString()):'n/a';
+      lines.push((o.name||'(sans nom)')+' | taille='+sz.x.toFixed(2)+'x'+sz.y.toFixed(2)+'x'+sz.z.toFixed(2)+' | couleur='+c);
+      candidateMeshes.push(o);
+      o.material.emissive=new THREE.Color(0x1a3a6a);
+      o.material.emissiveIntensity=0.25;
+    }
+  });
+
+  // Le mesh est un seul bloc fusionne (clavier+ecran+base). On analyse ses
+  // faces (triangles) pour trouver le plus grand groupe de faces coplanaires
+  // qui n'est ni le dessus du clavier ni le dessous de la base: c'est l'ecran.
+  function findScreenFace(mesh){
+    var geo=mesh.geometry;
+    if(!geo||!geo.attributes||!geo.attributes.position) return null;
+    mesh.updateMatrixWorld(true);
+    var mat=mesh.matrixWorld;
+    var posAttr=geo.attributes.position;
+    var idx=geo.index;
+    var triCount=idx?idx.count/3:posAttr.count/3;
+    var vA=new THREE.Vector3(),vB=new THREE.Vector3(),vC=new THREE.Vector3();
+    var cb=new THREE.Vector3(),ab=new THREE.Vector3();
+    var buckets={};
+    function getV(i,t){t.fromBufferAttribute(posAttr,i).applyMatrix4(mat);}
+    for(var t=0;t<triCount;t++){
+      var ia,ib,ic;
+      if(idx){ia=idx.getX(t*3);ib=idx.getX(t*3+1);ic=idx.getX(t*3+2);}
+      else{ia=t*3;ib=t*3+1;ic=t*3+2;}
+      getV(ia,vA);getV(ib,vB);getV(ic,vC);
+      cb.subVectors(vC,vB);ab.subVectors(vA,vB);cb.cross(ab);
+      var area=cb.length()*0.5;
+      if(area<1e-7) continue;
+      var n=cb.clone().normalize();
+      var key=Math.round(n.x*4)+','+Math.round(n.y*4)+','+Math.round(n.z*4);
+      var bk=buckets[key];
+      if(!bk){bk=buckets[key]={area:0,normal:new THREE.Vector3(),cx:0,cy:0,cz:0,points:[]};buckets[key]=bk;}
+      bk.area+=area;
+      bk.normal.addScaledVector(n,area);
+      bk.cx+=((vA.x+vB.x+vC.x)/3)*area;
+      bk.cy+=((vA.y+vB.y+vC.y)/3)*area;
+      bk.cz+=((vA.z+vB.z+vC.z)/3)*area;
+      bk.points.push(vA.clone(),vB.clone(),vC.clone());
+    }
+    var list=[];
+    for(var k in buckets){
+      var bk=buckets[k];
+      bk.normal.normalize();
+      bk.centroid=new THREE.Vector3(bk.cx/bk.area,bk.cy/bk.area,bk.cz/bk.area);
+      list.push(bk);
+    }
+    list.sort(function(a,b2){return b2.area-a.area;});
+    lines.push('-- Groupes de faces detectes (top 6) --');
+    for(var i=0;i<Math.min(6,list.length);i++){
+      var L=list[i];
+      lines.push('normal=('+L.normal.x.toFixed(2)+','+L.normal.y.toFixed(2)+','+L.normal.z.toFixed(2)+') aire='+L.area.toFixed(3));
+    }
+    // On exclut les grandes faces quasi-horizontales (dessus clavier / dessous base)
+    for(var i=0;i<list.length;i++){
+      var L=list[i];
+      if(Math.abs(L.normal.y)>0.85) continue;
+      return L;
+    }
+    return list[0]||null;
+  }
+
+  var chosen=null,chosenMesh=null;
+  for(var i=0;i<candidateMeshes.length;i++){
+    var f=findScreenFace(candidateMeshes[i]);
+    if(f&&(!chosen||f.area>chosen.area)){chosen=f;chosenMesh=candidateMeshes[i];}
+  }
+
+  lines.push('=== Resultat ===');
+  var screenWorldCenter=center, screenNormal=new THREE.Vector3(0,0,1);
+  if(chosen){
+    lines.push('Face ecran retenue: normal=('+chosen.normal.x.toFixed(2)+','+chosen.normal.y.toFixed(2)+','+chosen.normal.z.toFixed(2)+') aire='+chosen.area.toFixed(3));
+    var normal=chosen.normal.clone();
+    var worldUp=new THREE.Vector3(0,1,0);
+    var right=new THREE.Vector3().crossVectors(worldUp,normal);
+    if(right.lengthSq()<1e-4) right.set(1,0,0); else right.normalize();
+    var up=new THREE.Vector3().crossVectors(normal,right).normalize();
+    var minU=Infinity,maxU=-Infinity,minV=Infinity,maxV=-Infinity;
+    var rel=new THREE.Vector3();
+    for(var p=0;p<chosen.points.length;p++){
+      rel.copy(chosen.points[p]).sub(chosen.centroid);
+      var u=rel.dot(right),v=rel.dot(up);
+      if(u<minU)minU=u; if(u>maxU)maxU=u;
+      if(v<minV)minV=v; if(v>maxV)maxV=v;
+    }
+    var width=maxU-minU, height=maxV-minV;
+    var trueCenter=chosen.centroid.clone()
+      .addScaledVector(right,(minU+maxU)/2)
+      .addScaledVector(up,(minV+maxV)/2)
+      .addScaledVector(normal,0.004);
+    lines.push('Taille ecran detectee: '+width.toFixed(3)+' x '+height.toFixed(3));
+
+    var screenPlane=new THREE.Mesh(
+      new THREE.PlaneGeometry(Math.max(width,0.01),Math.max(height,0.01)),
+      new THREE.MeshBasicMaterial({map:screenTex,toneMapped:false,side:THREE.DoubleSide})
+    );
+    var basisM=new THREE.Matrix4().makeBasis(right,up,normal);
+    screenPlane.quaternion.setFromRotationMatrix(basisM);
+    screenPlane.position.copy(trueCenter);
+    scene.add(screenPlane);
+    screenWorldCenter=trueCenter;
+    screenNormal=normal;
+  } else {
+    lines.push('-> Aucune face ecran detectee automatiquement.');
+  }
+  dbg.textContent=lines.join('\n');
+
+  scene.add(g.scene);
+  g.scene.visible=false; // cache pendant la vue logo, reapparait au clic
+  pcScene=g.scene;
+
+  // Lumiere bleutee de l'ecran alignee sur la vraie position de l'ecran detecte
+  screenGlow.position.copy(screenWorldCenter).addScaledVector(screenNormal,0.3);
+
+  // ── Stocker toutes les données de l'écran pour le zoom parfait ──
+  CAM._screenNormal  = [screenNormal.x, screenNormal.y, screenNormal.z];
+  CAM._screenCenter  = [screenWorldCenter.x, screenWorldCenter.y, screenWorldCenter.z];
+  CAM._screenWidth   = chosen ? (maxU - minU) : 1.0;
+  CAM._screenHeight  = chosen ? (maxV - minV) : 0.6;
+  CAM._screenRight   = chosen ? [right.x, right.y, right.z] : [1,0,0];
+  CAM._screenUp      = chosen ? [up.x,    up.y,    up.z]    : [0,1,0];
+
+  // ── Distance mathématique parfaite ──
+  // Pour que l'écran 3D remplisse exactement le viewport :
+  //   tan(fov/2) = (screenHeight/2) / d   →   d = (screenHeight/2) / tan(fov/2)
+  // On prend le max entre hauteur-fit et largeur-fit (aspect ratio du viewport)
+  var fovRad   = camera.fov * Math.PI / 180;
+  var aspect   = innerWidth / innerHeight;
+  var dH = (CAM._screenHeight / 2) / Math.tan(fovRad / 2);        // fit vertical
+  var dW = (CAM._screenWidth  / 2) / Math.tan(fovRad / 2) / aspect; // fit horizontal
+  var dPerfect = Math.max(dH, dW) + 0.01; // tout petit offset pour ne pas clipper
+
+  CAM._screenDist = dPerfect;
+
+  // Position exacte de la caméra pour le cadrage parfait
+  var sn = screenNormal;
+  CAM.screen.pos  = [
+    screenWorldCenter.x + sn.x * dPerfect,
+    screenWorldCenter.y + sn.y * dPerfect,
+    screenWorldCenter.z + sn.z * dPerfect
+  ];
+  CAM.screen.look = [screenWorldCenter.x, screenWorldCenter.y, screenWorldCenter.z];
+  CAM.inside.look = [screenWorldCenter.x, screenWorldCenter.y, screenWorldCenter.z];
+
+  onModelLoaded();
+},null,function(e){console.error('pc err',e);onModelLoaded();});
+
+// Camera
+var camLook=new THREE.Vector3(0,LOGO_Y,0);
+var state='logo'; // 'logo' -> 'descending' -> 'exterior' -> 'moving' -> ...
+var idleT=0;
+// Vue de depart : on regarde le logo flottant, place juste devant lui
+var LOGO_VIEW={pos:[0,LOGO_Y,8],look:[0,LOGO_Y,0]};
+// CAM positions – screen pos/look sera recalculé après détection de l'écran
+var CAM={
+  start:{pos:[0,9,34],look:[0,5,-5]},
+  // Approche porte : centré, hauteur yeux, on regarde pile dans le couloir
+  door:{pos:[0,6.5,10],look:[0,5.5,0]},
+  // Franchissement porte : toujours x=0, on est passé, on commence à regarder gauche vers le PC
+  inside:{pos:[0,6.5,-2],look:[-3,5.5,-10]},
+  // Devant le PC : sur la gauche, devant la table – sera recalculé après détection écran
+  screen:{pos:[-4,6,-14],look:[-4,5.5,-18]}
+};
+
+// ─── Spline Catmull-Rom globale ───────────────────────────────────────────────
+// Evalue la spline sur N points de contrôle avec t dans [0, N-1]
+function splineEval(pts, t){
+  var n = pts.length;
+  var seg = Math.min(Math.floor(t), n-2);
+  var lt = t - seg;
+  var p0 = pts[Math.max(seg-1, 0)];
+  var p1 = pts[seg];
+  var p2 = pts[Math.min(seg+1, n-1)];
+  var p3 = pts[Math.min(seg+2, n-1)];
+  var t2=lt*lt, t3=t2*lt;
+  var out=[];
+  for(var i=0;i<p1.length;i++){
+    out[i]=0.5*((2*p1[i])+(-p0[i]+p2[i])*lt+(2*p0[i]-5*p1[i]+4*p2[i]-p3[i])*t2+(-p0[i]+3*p1[i]-3*p2[i]+p3[i])*t3);
+  }
+  return out;
+}
+
+function enterShop(){
+  if(state!=='exterior')return;
+  state='moving';
+
+  var startPos = [camera.position.x, camera.position.y, camera.position.z];
+  var startLook = [camLook.x, camLook.y, camLook.z];
+
+  var midX = (CAM.inside.pos[0] + CAM.screen.pos[0]) / 2;
+  var midZ = (CAM.inside.pos[2] + CAM.screen.pos[2]) / 2;
+  var pivot_pos  = [midX - 1, 6.3, midZ];
+  var pivot_look = [CAM.screen.look[0], CAM.screen.look[1], CAM.screen.look[2]];
+
+  var pts_pos = [startPos, CAM.door.pos, CAM.inside.pos, pivot_pos, CAM.screen.pos];
+  var pts_look= [startLook, CAM.door.look, CAM.inside.look, pivot_look, CAM.screen.look];
+
+  var N = pts_pos.length;
+  var TOTAL = 7.5;
+
+  // Phase 1 : trajet complet jusqu'à devant l'écran
+  var prog = {t: 0};
+  gsap.to(prog, {
+    t: N-1,
+    duration: TOTAL,
+    ease: 'power2.inOut',
+    onUpdate: function(){
+      var t = prog.t;
+      var frac = t / (N-1);
+      var p = splineEval(pts_pos, t);
+      var l = splineEval(pts_look, t);
+      camera.position.set(p[0], p[1], p[2]);
+      camLook.set(l[0], l[1], l[2]);
+    },
+    onComplete: function(){
+      doZoomIntoScreen();
+    }
+  });
+}
+
+// Clic sur le logo : la camera descend de la vue "logo" vers la vue
+// de depart devant le hanout (CAM.start), puis enchaine sur enterShop().
+
+function clickLogo(){
+  if(state!=='logo')return;
+  state='descending';
+  renderer.domElement.style.cursor=CURSOR_DEFAULT;
+
+  // Fade-out du logo en douceur, puis apparition du decor
+  // On rend tous les materiaux du logo transparents progressivement
+  var logoOpacity = {v: 1};
+  logoGroup.traverse(function(o){
+    if(o.isMesh && o.material){
+      o.material.transparent = true;
+      o.material.opacity = 1;
+    }
+  });
+  gsap.to(logoOpacity, {
+    v: 0,
+    duration: 0.9,
+    ease: 'power2.in',
+    onUpdate: function(){
+      logoGroup.traverse(function(o){
+        if(o.isMesh && o.material) o.material.opacity = logoOpacity.v;
+      });
+    },
+    onComplete: function(){
+      logoGroup.visible = false;
+    }
+  });
+
+  // Le decor apparait apres un court delai (laisser le logo commencer a disparaitre)
+  setTimeout(function(){
+    if(hanoutScene) hanoutScene.visible=true;
+    if(pcScene) pcScene.visible=true;
+    // Sol : fade in ultra-doux sur 3.2s — invisible au départ, personne le voit pas apparaître
+    if(floorMesh){
+      floorMesh.material.transparent=true;
+      floorMesh.material.opacity=0;
+      floorMesh.visible=true;
+      var floorFade={v:0};
+      gsap.to(floorFade,{
+        v:1, duration:3.2, delay:0.4, ease:'power1.inOut',
+        onUpdate:function(){ floorMesh.material.opacity=floorFade.v; },
+        onComplete:function(){ floorMesh.material.transparent=false; floorMesh.material.opacity=1; }
+      });
+    }
+  }, 300);
+
+  // La camera descend de la vue "logo" vers la vue de depart devant le
+  // hanout (CAM.start), puis enchaine sur enterShop().
+  var startPos  = [camera.position.x, camera.position.y, camera.position.z];
+  var startLook = [camLook.x, camLook.y, camLook.z];
+  var endPos  = CAM.start.pos;
+  var endLook = CAM.start.look;
+
+  var prog = {t: 0};
+  gsap.to(prog, {
+    t: 1,
+    duration: 2.2,
+    ease: 'power2.inOut',
+    onUpdate: function(){
+      var t=prog.t;
+      camera.position.set(
+        startPos[0]+(endPos[0]-startPos[0])*t,
+        startPos[1]+(endPos[1]-startPos[1])*t,
+        startPos[2]+(endPos[2]-startPos[2])*t
+      );
+      camLook.set(
+        startLook[0]+(endLook[0]-startLook[0])*t,
+        startLook[1]+(endLook[1]-startLook[1])*t,
+        startLook[2]+(endLook[2]-startLook[2])*t
+      );
+    },
+    onComplete: function(){
+      state='exterior';
+      idleT=0;
+      enterShop();
+    }
+  });
+}
+
+// Phase 2 : l'iframe part de la position exacte de l'écran 3D et explose en plein écran
+function doZoomIntoScreen(){
+  var sc = CAM._screenCenter || CAM.screen.look;
+  var sw = CAM._screenWidth  || 1.0;
+  var sh = CAM._screenHeight || 0.6;
+  var sr = CAM._screenRight  || [1,0,0];
+  var su = CAM._screenUp     || [0,1,0];
+
+  // ── Projeter les 4 coins de l'écran 3D en coordonnées pixel 2D ──
+  function project(wx, wy, wz){
+    var v = new THREE.Vector4(wx, wy, wz, 1);
+    v.applyMatrix4(camera.matrixWorldInverse);
+    v.applyMatrix4(camera.projectionMatrix);
+    // NDC → pixel
+    return {
+      x: ( v.x / v.w * 0.5 + 0.5) * innerWidth,
+      y: (-v.y / v.w * 0.5 + 0.5) * innerHeight
+    };
+  }
+
+  var hw = sw / 2, hh = sh / 2;
+  var corners = [
+    project(sc[0] + sr[0]*hw + su[0]*hh,  sc[1] + sr[1]*hw + su[1]*hh,  sc[2] + sr[2]*hw + su[2]*hh),  // top-right
+    project(sc[0] - sr[0]*hw + su[0]*hh,  sc[1] - sr[1]*hw + su[1]*hh,  sc[2] - sr[2]*hw + su[2]*hh),  // top-left
+    project(sc[0] - sr[0]*hw - su[0]*hh,  sc[1] - sr[1]*hw - su[1]*hh,  sc[2] - sr[2]*hw - su[2]*hh),  // bottom-left
+    project(sc[0] + sr[0]*hw - su[0]*hh,  sc[1] + sr[1]*hw - su[1]*hh,  sc[2] + sr[2]*hw - su[2]*hh),  // bottom-right
+  ];
+
+  // Bounding box en pixels
+  var minX = Math.min(corners[0].x, corners[1].x, corners[2].x, corners[3].x);
+  var maxX = Math.max(corners[0].x, corners[1].x, corners[2].x, corners[3].x);
+  var minY = Math.min(corners[0].y, corners[1].y, corners[2].y, corners[3].y);
+  var maxY = Math.max(corners[0].y, corners[1].y, corners[2].y, corners[3].y);
+
+  var rectW = maxX - minX;
+  var rectH = maxY - minY;
+
+  // Précharger le site
+  document.getElementById('iframe').src = 'boutique.html';
+
+  // Placer l'iframe exactement sur l'écran 3D
+  var wf = document.getElementById('wf');
+  wf.style.cssText = [
+    'position:fixed',
+    'left:' + minX + 'px',
+    'top:'  + minY + 'px',
+    'width:'  + rectW + 'px',
+    'height:' + rectH + 'px',
+    'z-index:300',
+    'opacity:1',
+    'pointer-events:none',
+    'background:#0f0b07',
+    'overflow:hidden',
+    'border-radius:2px',
+    'transition:none'
+  ].join(';');
+  wf.querySelector('iframe').style.cssText = 'width:'+innerWidth+'px;height:'+innerHeight+'px;border:none;margin-left:-'+minX+'px;margin-top:-'+minY+'px;';
+
+  // Attendre 1 frame que l'iframe soit placée, puis animer vers plein écran
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){
+
+    wf.style.transition = [
+      'left 0.35s cubic-bezier(0.4,0,0.2,1)',
+      'top 0.35s cubic-bezier(0.4,0,0.2,1)',
+      'width 0.35s cubic-bezier(0.4,0,0.2,1)',
+      'height 0.35s cubic-bezier(0.4,0,0.2,1)'
+    ].join(',');
+
+    wf.style.left   = '0px';
+    wf.style.top    = '0px';
+    wf.style.width  = innerWidth  + 'px';
+    wf.style.height = innerHeight + 'px';
+
+    // Remettre l'iframe en taille normale en même temps
+    wf.querySelector('iframe').style.transition = 'margin 0.35s cubic-bezier(0.4,0,0.2,1), width 0.35s cubic-bezier(0.4,0,0.2,1), height 0.35s cubic-bezier(0.4,0,0.2,1)';
+    wf.querySelector('iframe').style.width  = '100%';
+    wf.querySelector('iframe').style.height = '100%';
+    wf.querySelector('iframe').style.marginLeft = '0';
+    wf.querySelector('iframe').style.marginTop  = '0';
+
+    // Une fois l'expand terminé : activer les clics, cacher le canvas
+    setTimeout(function(){
+      wf.style.cssText = 'position:fixed;inset:0;z-index:300;opacity:1;pointer-events:auto;background:#0f0b07;transition:none;';
+      wf.querySelector('iframe').style.cssText = 'width:100%;height:100%;border:none;';
+      renderer.domElement.style.visibility = 'hidden';
+    }, 370);
+
+  });});
+}
+
+function exitSite(){
+  var ov=document.getElementById('ov');
+  ov.classList.add('in');
+  setTimeout(function(){
+    renderer.domElement.style.visibility = 'visible';
+    var wf = document.getElementById('wf');
+    wf.style.cssText = 'position:fixed;inset:0;z-index:300;opacity:0;pointer-events:none;transition:none;';
+    wf.querySelector('iframe').style.cssText = 'width:100%;height:100%;border:none;';
+    document.getElementById('iframe').src = 'about:blank';
+    camera.position.set(0,9,34);
+    camLook.set(0,5,-5);
+    camera.fov = 55;
+    camera.updateProjectionMatrix();
+    state='exterior'; idleT=0;
+    setTimeout(function(){ ov.classList.remove('in'); }, 200);
+  }, 700);
+}
+
+// ── Raycasting + rotation manuelle (drag souris/tactile) du logo flottant ──
+var raycaster=new THREE.Raycaster();
+var mouseNDC=new THREE.Vector2(0,0);
+
+function updateMouseNDC(clientX,clientY){
+  mouseNDC.x=(clientX/innerWidth)*2-1;
+  mouseNDC.y=-(clientY/innerHeight)*2+1;
+}
+
+var DRAG_THRESHOLD=4;     // px de tolerance avant de considerer que c'est un drag (pas un clic)
+var ROT_SENSITIVITY=0.008; // rad de rotation Y par pixel glisse horizontalement
+var TILT_SENSITIVITY=0.006;// rad d'inclinaison X par pixel glisse verticalement
+var TILT_MAX=0.5;          // inclinaison max pour ne pas retourner completement la medaille
+var dragDist=0;
+
+function onLogoPointerDown(e){
+  updateMouseNDC(e.clientX,e.clientY);
+  if(state!=='logo'||!logoGroup)return;
+  logoDragging=true;
+  logoDragMoved=false;
+  dragDist=0;
+  logoPointerLastX=e.clientX;
+  logoPointerLastY=e.clientY;
+  if(renderer.domElement.setPointerCapture){
+    try{ renderer.domElement.setPointerCapture(e.pointerId); }catch(err){}
+  }
+}
+
+function onLogoPointerMove(e){
+  updateMouseNDC(e.clientX,e.clientY);
+  if(!logoDragging||!logoGroup)return;
+  var dx=e.clientX-logoPointerLastX;
+  var dy=e.clientY-logoPointerLastY;
+  logoPointerLastX=e.clientX;
+  logoPointerLastY=e.clientY;
+  dragDist+=Math.abs(dx)+Math.abs(dy);
+  if(dragDist>DRAG_THRESHOLD)logoDragMoved=true;
+
+  var rotDelta=dx*ROT_SENSITIVITY;
+  logoGroup.rotation.y+=rotDelta;
+  logoTiltX=Math.max(-TILT_MAX,Math.min(TILT_MAX,logoTiltX+dy*TILT_SENSITIVITY));
+  // Estime la vitesse instantanee (lissee) pour l'inertie au relachement
+  logoRotVelY=logoRotVelY*0.7+(rotDelta/0.016)*0.3;
+}
+
+function onLogoPointerUp(e){
+  if(!logoDragging)return;
+  logoDragging=false;
+  if(!logoDragMoved&&state==='logo'&&logoGroup){
+    raycaster.setFromCamera(mouseNDC,camera);
+    var hits=raycaster.intersectObject(logoGroup,true);
+    if(hits.length>0)clickLogo();
+  }
+}
+
+renderer.domElement.addEventListener('pointerdown',onLogoPointerDown);
+window.addEventListener('pointermove',onLogoPointerMove);
+window.addEventListener('pointerup',onLogoPointerUp);
+window.addEventListener('pointercancel',onLogoPointerUp);
+
+renderer.domElement.style.cursor=CURSOR_DEFAULT;
+
+var clock=new THREE.Clock();
+var lastT=0;
+function animate(){
+  requestAnimationFrame(animate);
+  var t=clock.getElapsedTime();
+  var dt=Math.min(t-lastT,0.1); // clamp pour eviter les sauts si l'onglet etait en arriere-plan
+  lastT=t;
+
+  if(state==='exterior'){
+    idleT+=0.004;
+    camera.position.x=Math.sin(idleT*0.7)*1.2;
+    camera.position.y=9+Math.sin(idleT*0.5)*0.4;
+  }
+
+  if(logoGroup && state==='logo'){
+    // Rotation : pendant un drag c'est la souris qui pilote (voir onLogoPointerMove),
+    // sinon on applique l'inertie qui revient en douceur vers la vitesse ambiante
+    if(!logoDragging){
+      logoRotVelY+=(LOGO_BASE_ROT_SPEED-logoRotVelY)*0.04;
+      logoTiltX+=(0-logoTiltX)*0.06; // l'inclinaison revient a plat
+    }
+    logoGroup.rotation.y+=logoRotVelY*dt;
+    logoGroup.rotation.x=logoTiltX;
+
+    // Flottement vertical
+    logoGroup.position.y=LOGO_Y+Math.sin(t*1.3)*0.35;
+
+    // Hover detection
+    raycaster.setFromCamera(mouseNDC,camera);
+    var hits=raycaster.intersectObject(logoGroup,true);
+    logoHover=hits.length>0;
+    logoTargetScale=logoHover?1.25:1;
+    renderer.domElement.style.cursor=logoDragging?CURSOR_GRABBING:(logoHover?CURSOR_HOVER:CURSOR_DEFAULT);
+
+    // Idle leger de la camera devant le logo
+    camera.position.x=LOGO_VIEW.pos[0]+Math.sin(t*0.25)*0.5;
+    camera.position.y=LOGO_VIEW.pos[1]+Math.sin(t*0.4)*0.2;
+    camera.position.z=LOGO_VIEW.pos[2];
+    camLook.set(LOGO_VIEW.look[0],logoGroup.position.y,LOGO_VIEW.look[2]);
+
+    logoScale+=(logoTargetScale-logoScale)*0.12;
+    logoGroup.scale.setScalar(LOGO_BASE_SCALE*logoScale);
+  }
+
+  var dp=dust.geometry.attributes.position.array;
+  for(var i=0;i<DN;i++){
+    dp[i*3+1]+=0.003;
+    dp[i*3]+=Math.sin(t*0.5+i)*0.001;
+    if(dp[i*3+1]>24)dp[i*3+1]=0;
+  }
+  dust.geometry.attributes.position.needsUpdate=true;
+  interior.intensity=2.8+Math.sin(t*3.7)*0.1;
+  screenGlow.intensity=0.7+Math.sin(t*2.1)*0.1;
+  camera.lookAt(camLook);
+  renderer.render(scene,camera);
+}
+animate();
+
+window.addEventListener('resize',function(){
+  camera.aspect=innerWidth/innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth,innerHeight);
+});
+})();
+</script></body></html>
